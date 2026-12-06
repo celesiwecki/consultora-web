@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mica y Cele Consultora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: consultora de software seria y confiable, al estilo de una agencia de desarrollo
+   IDEA el panel de un sistema de gestión real: cada sección se ordena como un producto bien hecho
+   PICTURE notebook con un tablero de gestión y un celular con el asistente de WhatsApp encima
+   COLOUR blanco, azul marino #0b1b3f, azul #2f5bea para acciones, rosa #ff2e7e solo como detalle
+   TYPE Plus Jakarta Sans 700/800 + Inter
+   LAYOUT laptop: texto y botones a la izquierda, equipo a la derecha, cifras abajo; teléfono: texto, imagen, cifras */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1428);--alt:light-dark(#f3f6fc,#0f1c36);--ink:light-dark(#0b1b3f,#eef2fb);--mut:light-dark(#4f5d7a,#a9b5cf);--line:light-dark(#dde4f2,#22345a);--card:light-dark(#ffffff,#13234a);--blue:light-dark(#2f5bea,#6d8dff);--pink:#ff2e7e;--navy:#0b1b3f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1200px;margin-inline:auto}
+.sh{display:grid;gap:12px;max-width:720px;margin-bottom:40px}.sh p{color:var(--mut);font-size:17px}
+.sh.c{margin-inline:auto;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--line);background:var(--card);transition:background .15s,border-color .15s}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.p:hover{background:#2147c9}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{font:800 20px "Plus Jakarta Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--navy);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px;position:relative}
+.logo i::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--pink);border:2px solid var(--bg)}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:500;color:var(--mut)}nav ul a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px}
+@media(max-width:820px){nav ul{display:none}}
+@media(max-width:420px){nav .btn{padding:0 12px;font-size:14px}.logo{font-size:18px}}
+</style>
+<nav><div class="in">
+  <a class="logo" href="#inicio"><i>M</i>Mica &amp; Cele</a>
+  <ul><li><a href="#servicios">Servicios</a></li><li><a href="#rubros">Rubros</a></li><li><a href="#casos">Casos</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#equipo">Equipo</a></li></ul>
+  <a class="btn p" href="#contacto">Pedí una cotización</a>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--alt),var(--bg))}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,4.8vw,56px)}
+.hero .lead{font-size:18px;color:var(--mut);margin-top:18px;max-width:34em}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.checks svg{flex:none;width:22px;height:22px;margin-top:1px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.shot{position:relative;padding:0 0 40px}
+.lap{background:var(--navy);border-radius:14px 14px 4px 4px;padding:10px;box-shadow:0 30px 60px -30px #0b1b3f80}
+.scr{background:#fff;color:#0b1b3f;border-radius:6px;display:grid;grid-template-columns:110px minmax(0,1fr);min-height:300px;overflow:hidden;font-size:12px}
+.side{background:#0f2350;color:#c7d3f2;padding:14px 10px;display:grid;gap:6px;align-content:start}
+.side b{color:#fff;font:800 13px "Plus Jakarta Sans",sans-serif;margin-bottom:8px}
+.side span{padding:6px 8px;border-radius:6px}.side span.on{background:#2f5bea;color:#fff}
+.main{padding:14px;display:grid;gap:12px;align-content:start}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kp div{border:1px solid #e3e9f5;border-radius:8px;padding:8px}
+.kp small{color:#6a7896;display:block}.kp strong{font:700 15px "Plus Jakarta Sans",sans-serif}
+.chart{height:70px;display:flex;align-items:flex-end;gap:6px;border-bottom:1px solid #e3e9f5;padding-bottom:4px}
+.chart i{flex:1;background:#c9d6fb;border-radius:3px 3px 0 0}.chart i:nth-last-child(2){background:#2f5bea}.chart i:last-child{background:#ff2e7e}
+.tb{display:grid;gap:4px}.tb div{display:flex;justify-content:space-between;gap:8px;padding:5px 6px;border-radius:5px;background:#f5f8fd}
+.tb em{font-style:normal;font-weight:600;white-space:nowrap}
+.ok{color:#0a7a4f;font-weight:600}.wa{color:#c2410c;font-weight:600}
+.base{height:12px;background:#cbd3e3;border-radius:0 0 14px 14px;margin:0 -4%}
+.ph{position:absolute;left:-14px;bottom:0;width:150px;background:var(--navy);border-radius:22px;padding:7px;box-shadow:0 20px 40px -18px #0b1b3f99}
+.ph .s{background:#eef3f0;border-radius:16px;padding:10px 8px;display:grid;gap:6px;font-size:11px;color:#0b1b3f;min-height:200px;align-content:start}
+.ph .t{font-weight:700;font-size:11px;padding-bottom:6px;border-bottom:1px solid #d5dfda}
+.ph .m{padding:6px 8px;border-radius:10px;background:#fff;max-width:90%}
+.ph .m.r{justify-self:end;background:#d9fdd3}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+@media(max-width:520px){.scr{grid-template-columns:1fr}.side{display:none}.ph{width:120px;left:-4px}.kp div:nth-child(3){display:none}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band hero" id="inicio"><div class="in hg">
+  <div>
+    <h1>Desarrollo de sistemas de gestión a medida para empresas argentinas</h1>
+    <p class="lead">Diseñamos, desarrollamos y ponemos en marcha software de gestión y asistentes con inteligencia artificial para pymes, adaptados al trabajo real de cada rubro.</p>
+    <ul class="checks">
+      <li><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2f5bea"/><path d="M6.5 11.5l3 3 6-6.5" stroke="#fff" stroke-width="2" fill="none"/></svg>Sistemas web listos para usar o desarrollados a medida</li>
+      <li><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2f5bea"/><path d="M6.5 11.5l3 3 6-6.5" stroke="#fff" stroke-width="2" fill="none"/></svg>Seguridad de la información incluida desde el diseño</li>
+      <li><svg viewBox="0 0 22 22"><circle cx="11" cy="11" r="11" fill="#2f5bea"/><path d="M6.5 11.5l3 3 6-6.5" stroke="#fff" stroke-width="2" fill="none"/></svg>Implementación, capacitación y soporte continuo</li>
+    </ul>
+    <div class="acts"><a class="btn p" href="#contacto">Pedí una cotización</a><a class="btn" href="#casos">Ver casos</a></div>
+  </div>
+  <div class="shot" aria-label="Ejemplo de tablero de gestión y asistente de WhatsApp">
+    <div class="lap"><div class="scr">
+      <div class="side"><b>Obra OS</b><span class="on">Tablero</span><span>Presupuestos</span><span>Stock</span><span>Facturación</span><span>Proveedores</span><span>Obras</span></div>
+      <div class="main">
+        <div class="kp"><div><small>Ventas del mes</small><strong>$ 18,4 M</strong></div><div><small>Presupuestos</small><strong>42</strong></div><div><small>Stock bajo</small><strong>6</strong></div></div>
+        <div class="chart"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:60%"></i><i style="height:78%"></i><i style="height:92%"></i></div>
+        <div class="tb"><div>Obra Saavedra<span class="ok">Facturado</span></div><div>Cemento × 40<em>$ 412.000</em></div><div>Arena gruesa<span class="wa">Reponer</span></div></div>
+      </div>
+    </div></div>
+    <div class="base"></div>
+    <p style="font-size:13px;color:var(--mut);margin-top:14px">Pantallas de ejemplo.</p>
+    <div class="ph"><div class="s"><div class="t">Asistente virtual</div><div class="m">Hola, ¿tienen turno el sábado?</div><div class="m r">Sí, a las 11:00 o 13:30. ¿Cuál te reservo?</div><div class="m">A las 11, gracias</div></div></div>
+  </div>
+</div></section>
+
+<style>
+.stats{border-block:1px solid var(--line);padding-block:28px;padding-inline:max(5vw,16px)}
+.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stats strong{display:block;font:800 clamp(28px,3.4vw,38px) "Plus Jakarta Sans",sans-serif;color:var(--blue)}
+.stats span{color:var(--mut);font-size:15px}
+@media(max-width:700px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="stats"><div class="in">
+  <div><strong>4</strong><span>sistemas propios desarrollados</span></div>
+  <div><strong>3</strong><span>rubros con solución lista para usar</span></div>
+  <div><strong>14 días</strong><span>de prueba gratis en Logística OS</span></div>
+  <div><strong>100%</strong><span>desarrollo propio en Argentina</span></div>
+</div></div>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:grid;gap:12px;align-content:start;transition:border-color .15s,box-shadow .15s}
+.sc:hover{border-color:var(--blue);box-shadow:0 14px 30px -20px #2f5bea66}
+.ic{width:48px;height:48px;border-radius:12px;background:color-mix(in srgb,var(--blue) 12%,var(--card));display:grid;place-items:center}
+.ic svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:2}
+.sc p{color:var(--mut)}
+.sc a{color:var(--blue);font-weight:600;text-decoration:none;margin-top:4px}.sc a:hover{text-decoration:underline}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="servicios"><div class="in">
+  <div class="sh"><h2>Servicios</h2><p>Acompañamos a cada empresa desde el diagnóstico hasta el soporte, con soluciones que crecen junto al negocio.</p></div>
+  <div class="svc">
+    <div class="sc"><div class="ic"><svg viewBox="0 0 26 26"><rect x="3" y="4" width="20" height="18" rx="3"/><path d="M3 10h20M8 15h5M8 18h9"/></svg></div><h3>Sistemas de gestión por rubro</h3><p>Plataformas web por suscripción mensual para corralones y constructoras, transporte y distribución, estética y servicios.</p><a href="#contacto">Pedí una demo →</a></div>
+    <div class="sc"><div class="ic"><svg viewBox="0 0 26 26"><path d="M9 7l-6 6 6 6M17 7l6 6-6 6M14 5l-2 16"/></svg></div><h3>Desarrollo a medida</h3><p>Software diseñado para los procesos de tu empresa, con los módulos, permisos y reportes que necesitás.</p><a href="#contacto">Pedí una estimación →</a></div>
+    <div class="sc"><div class="ic"><svg viewBox="0 0 26 26"><path d="M4 5h18v12H11l-5 4v-4H4z"/><path d="M9 11h8"/></svg></div><h3>Asistentes con inteligencia artificial</h3><p>Atención automática por WhatsApp, Instagram y Facebook: responde consultas, toma turnos y deriva a una persona cuando hace falta.</p><a href="#contacto">Consultá →</a></div>
+    <div class="sc"><div class="ic"><svg viewBox="0 0 26 26"><path d="M13 3l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V6z"/><path d="M9.5 13l2.5 2.5 4.5-5"/></svg></div><h3>Ciberseguridad</h3><p>Revisión de accesos, roles y permisos, resguardo de datos y buenas prácticas para proteger la información de tu empresa y tus clientes.</p><a href="#contacto">Consultá →</a></div>
+    <div class="sc"><div class="ic"><svg viewBox="0 0 26 26"><circle cx="11.5" cy="11.5" r="7.5"/><path d="M17 17l6 6M8.5 11.5l2 2 4-4"/></svg></div><h3>Testing y control de calidad</h3><p>Probamos sistemas y sitios como lo haría un usuario real y entregamos un informe con cada error, su gravedad y cómo resolverlo.</p><a href="#contacto">Consultá →</a></div>
+    <div class="sc"><div class="ic"><svg viewBox="0 0 26 26"><path d="M4 21h18M7 17v-6M12 17V6M17 17v-4"/></svg></div><h3>Digitalización administrativa</h3><p>Migramos planillas de Excel a un sistema: caja, gastos, stock, proveedores, vencimientos y reportes mensuales.</p><a href="#contacto">Consultá →</a></div>
+  </div>
+</div></section>
+
+<style>
+.rub{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rc{border-radius:14px;padding:28px;background:var(--navy);color:#eef2fb;display:grid;gap:14px;align-content:start;position:relative;overflow:hidden}
+.rc::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:#2f5bea55}
+.rc:nth-child(2)::after{background:#ff2e7e44}.rc:nth-child(3)::after{background:#6d8dff44}
+.rc p{color:#b9c4dd}
+.rc ul{margin:0;padding-left:18px;color:#dbe2f3;display:grid;gap:4px}
+@media(max-width:900px){.rub{grid-template-columns:1fr}}
+</style>
+<section class="band" id="rubros" style="background:var(--alt)"><div class="in">
+  <div class="sh"><h2>Soluciones por rubro</h2><p>Cada sistema parte de los problemas diarios del sector, para que tu equipo lo use desde el primer día.</p></div>
+  <div class="rub">
+    <div class="rc"><h3>Construcción</h3><p>Corralones, distribuidores de materiales y constructoras.</p><ul><li>Presupuestos y facturación</li><li>Stock y proveedores</li><li>Rentabilidad por obra</li></ul></div>
+    <div class="rc"><h3>Transporte y distribución</h3><p>Empresas con flota propia, de pocos vehículos hasta 100.</p><ul><li>Viajes, choferes y flota</li><li>Combustible y mantenimiento</li><li>Ganancia por viaje y cliente</li></ul></div>
+    <div class="rc"><h3>Servicios con turnos</h3><p>Estética, peluquerías, consultorios y profesionales.</p><ul><li>Reservas online con seña</li><li>Caja y liquidaciones</li><li>Atención automática por WhatsApp</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;position:relative}
+.steps::before{content:"";position:absolute;left:24px;right:24px;top:24px;height:2px;background:var(--line)}
+.st{position:relative;display:grid;gap:10px;align-content:start}
+.st b{width:48px;height:48px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font:800 18px "Plus Jakarta Sans",sans-serif}
+.st:last-child b{background:var(--blue);color:#fff}
+.st p{color:var(--mut);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:1fr;gap:22px}.steps::before{left:23px;right:auto;top:24px;bottom:24px;width:2px;height:auto}.st{grid-template-columns:48px minmax(0,1fr);column-gap:16px}.st b{grid-row:span 2}}
+</style>
+<section class="band" id="proceso"><div class="in">
+  <div class="sh"><h2>Cómo trabajamos</h2><p>Un proceso claro, con entregas por etapas y comunicación directa con quienes desarrollan tu sistema.</p></div>
+  <div class="steps">
+    <div class="st"><b>1</b><h3>Diagnóstico</h3><p>Relevamos cómo trabaja tu empresa y qué procesos conviene ordenar primero.</p></div>
+    <div class="st"><b>2</b><h3>Propuesta</h3><p>Definimos alcance, módulos, tiempos y costo, todo por escrito.</p></div>
+    <div class="st"><b>3</b><h3>Desarrollo</h3><p>Construimos por etapas y vas viendo avances funcionando.</p></div>
+    <div class="st"><b>4</b><h3>Pruebas y seguridad</h3><p>Testeamos cada módulo y revisamos accesos antes de publicarlo.</p></div>
+    <div class="st"><b>5</b><h3>Implementación</h3><p>Migramos tus datos, capacitamos al equipo y damos soporte.</p></div>
+  </div>
+</div></section>
+
+<style>
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cs{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.cs .top{background:var(--navy);color:#fff;padding:22px 26px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.cs .top h3{font-size:22px}
+.st2{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:#ffffff1f;white-space:nowrap}
+.cs .bd{padding:24px 26px;display:grid;gap:14px;align-content:start}
+.cs .r{color:var(--blue);font-weight:600;font-size:14px}
+.cs p{color:var(--mut)}
+.mods{display:flex;flex-wrap:wrap;gap:6px}
+.mods span{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--alt);border:1px solid var(--line)}
+.cs .ft{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.cs .who{font-size:14px;color:var(--mut)}
+.cs .ft a{color:var(--blue);font-weight:600;text-decoration:none}.cs .ft a:hover{text-decoration:underline}
+.price{font-size:14px;color:var(--mut)}
+@media(max-width:820px){.cases{grid-template-columns:1fr}}
+</style>
+<section class="band" id="casos" style="background:var(--alt)"><div class="in">
+  <div class="sh"><h2>Casos y productos</h2><p>Sistemas que diseñamos, desarrollamos y probamos. Podés ver las demos online.</p></div>
+  <div class="cases" id="pl"></div>
+</div></section>
+
+<style>
+.tech{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.tech span{padding:12px 20px;border:1px solid var(--line);border-radius:10px;font-weight:600;background:var(--card)}
+</style>
+<section class="band"><div class="in">
+  <div class="sh c"><h2>Tecnologías que usamos</h2><p>Herramientas modernas y confiables para que tu sistema sea rápido, seguro y accesible desde cualquier dispositivo.</p></div>
+  <div class="tech"><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>Neon</span><span>Vercel</span><span>Git y GitHub</span><span>Postman</span><span>Mercado Pago</span><span>WhatsApp Business</span><span>Meta</span><span>Inteligencia artificial</span></div>
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.mem{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px}
+.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font:800 28px "Plus Jakarta Sans",sans-serif;color:#fff}
+.mem h3{font-size:22px}
+.mem .role{color:var(--blue);font-weight:600;margin:4px 0 10px}
+.mem p{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:6px;background:var(--alt);border:1px solid var(--line)}
+@media(max-width:820px){.team{grid-template-columns:1fr}}
+@media(max-width:420px){.mem{grid-template-columns:1fr}}
+</style>
+<section class="band" id="equipo"><div class="in">
+  <div class="sh"><h2>Nuestro equipo</h2><p>Entre las dos cubrimos el desarrollo, la seguridad, las pruebas y la atención de cada cliente, de la primera reunión al soporte.</p></div>
+  <div class="team">
+    <div class="mem"><div class="av" style="background:#2f5bea">M</div><div>
+      <h3>Micaela García</h3><p class="role">Co-fundadora y especialista en ciberseguridad</p>
+      <p>Creó Logística OS, el sistema para empresas de transporte, y co-creó Obra OS para corralones y constructoras. Se ocupa de que cada sistema resuelva el trabajo diario del rubro y de que los datos de cada cliente estén protegidos.</p>
+      <div class="chips"><span>Ciberseguridad</span><span>Logística OS</span><span>Obra OS</span></div>
+    </div></div>
+    <div class="mem"><div class="av" style="background:#ff2e7e">C</div><div>
+      <h3>Celeste Siwecki</h3><p class="role">Co-fundadora</p>
+      <p>Estudiante de Análisis de Sistemas. Co-creó Obra OS, armó el sistema de turnos de Moon Nails y la oficina virtual con IA. Prueba cada sistema antes de que llegue al cliente.</p>
+      <div class="chips"><span>Análisis funcional</span><span>QA y testing</span><span>Asistentes con IA</span></div>
+    </div></div>
+  </div>
+</div></section>
+
+<style>
+.faq{display:grid;gap:10px;max-width:860px;margin-inline:auto}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 22px}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--blue)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--mut);padding-bottom:20px}
+</style>
+<section class="band" style="background:var(--alt)"><div class="in">
+  <div class="sh c"><h2>Preguntas frecuentes</h2></div>
+  <div class="faq">
+    <details open><summary>¿Tengo que saber de tecnología para usar el sistema?</summary><p>No. Diseñamos cada pantalla para que se use sin conocimientos técnicos y capacitamos a tu equipo en la puesta en marcha.</p></details>
+    <details><summary>¿Cuánto cuesta un sistema?</summary><p>Los sistemas por rubro se pagan con una suscripción mensual según la cantidad de usuarios. Los desarrollos a medida se cotizan después del diagnóstico, con el costo y los tiempos por escrito.</p></details>
+    <details><summary>¿Puedo pasar mis datos desde Excel?</summary><p>Sí. Migramos tus clientes, productos, stock y saldos desde tus planillas para que no tengas que cargar todo de nuevo.</p></details>
+    <details><summary>¿Mis datos están seguros?</summary><p>Cada usuario tiene su rol y solo ve lo que le corresponde. Revisamos accesos y permisos antes de publicar y hacemos resguardo de la información.</p></details>
+    <details><summary>¿Funciona en el celular?</summary><p>Sí. Los sistemas funcionan desde la computadora, la tablet o el celular, sin instalar nada.</p></details>
+  </div>
+</div></section>
+
+<style>
+.cta{background:var(--navy);color:#eef2fb;border-radius:20px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px;align-items:center;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:#ff2e7e33}
+.cta h2{font-size:clamp(28px,3.6vw,40px)}
+.cta p{color:#b9c4dd;margin-top:14px;font-size:17px}
+.cbox{background:#13234a;border:1px solid #22345a;border-radius:14px;padding:24px;display:grid;gap:12px;position:relative;z-index:1}
+.cbox .l{font-size:14px;color:#a9b5cf}
+.cbox .v{font:700 18px "Plus Jakarta Sans",sans-serif;overflow-wrap:anywhere}
+.cbox .v a{text-decoration:none}
+.cbox button{font:600 15px Inter,sans-serif;min-height:46px;border-radius:10px;border:0;background:#2f5bea;color:#fff;padding:0 20px;cursor:pointer;justify-self:start}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);margin-top:clamp(48px,7vw,96px)}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:14px;color:var(--mut)}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+@media(max-width:820px){.cta{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contacto" style="padding-bottom:0"><div class="in">
+  <div class="cta">
+    <div><h2>Contanos qué necesita tu empresa</h2><p>Coordinamos una reunión sin costo, te mostramos los sistemas funcionando y te enviamos una propuesta a medida.</p></div>
+    <div class="cbox">
+      <div class="l">Escribinos a</div>
+      <div class="v"><a href="mailto:celestesiwecki32@gmail.com">celestesiwecki32@gmail.com</a></div>
+      <button type="button" id="cp">Copiar mail</button>
+      <div class="l">Respondemos dentro de las 24 horas hábiles.</div>
+    </div>
+  </div>
+</div></section>
+<footer><div class="in">
+  <span>© 2026 Mica &amp; Cele · Consultora de sistemas · Buenos Aires, Argentina</span>
+  <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#proceso">Proceso</a><a href="#equipo">Equipo</a></span>
+</div></footer>
+
+<script>
+{
+const P=[
+ {n:"Obra OS",rub:"Construcción",st:"En pruebas con usuarios",d:"Sistema de gestión para corralones, distribuidores de materiales y constructoras, en un solo sistema con todos los módulos.",m:["Presupuestos","Facturación","Stock","Proveedores","Obras pendientes","Cash flow por obra"],who:"Mica y Cele",url:"https://corralon-os.vercel.app",lab:"Ver demo →"},
+ {n:"Logística OS",rub:"Transporte y distribución",st:"Prueba gratis 14 días",d:"Gestión para empresas de transporte con flota propia: viajes, choferes, combustible, cotizador y ganancia por viaje.",m:["Flota y mantenimiento","Viajes","App del chofer","Combustible","Cotizador","Facturación y caja"],who:"Mica",url:"https://logistica-os-sigma.vercel.app",lab:"Ver demo →",pr:"Planes desde $45.000 por mes"},
+ {n:"Moon Nails Studio",rub:"Servicios con turnos",st:"En uso",d:"Turnos online con horarios y precios a la vista, más la administración del local: caja, liquidaciones, stock y fichas de clientas.",m:["Turnos online","Seña por Mercado Pago","Caja diaria","Liquidaciones","Stock de insumos","Fichas de clientas"],who:"Cele",url:"https://moon-nails-turnos.vercel.app",lab:"Ver página de turnos →"},
+ {n:"Oficina virtual",rub:"Atención al cliente con IA",st:"En desarrollo",d:"Un equipo de agentes de inteligencia artificial que atiende el WhatsApp del negocio, responde consultas y organiza turnos.",m:["Responde WhatsApp","Organiza turnos","Usa la información del negocio","Deriva a una persona"],who:"Cele",url:"",lab:""}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("pl").innerHTML=P.map(p=>`<article class="cs"><div class="top"><h3>${esc(p.n)}</h3><span class="st2">${esc(p.st)}</span></div><div class="bd"><span class="r">${esc(p.rub)}</span><p>${esc(p.d)}</p><div class="mods">${p.m.map(x=>`<span>${esc(x)}</span>`).join("")}</div>${p.pr?`<p class="price">${esc(p.pr)}</p>`:""}<div class="ft"><span class="who">Desarrollado por ${esc(p.who)}</span>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.lab)}</a>`:`<a href="#contacto">Pedí una demo →</a>`}</div></div></article>`).join("");
+const cp=document.getElementById("cp");
+cp.addEventListener("click",()=>{navigator.clipboard?.writeText("celestesiwecki32@gmail.com").then(()=>{cp.textContent="¡Copiado!"},()=>{cp.textContent="Copialo de arriba"}).catch(()=>{})});
+}
+</script>
+</body>
+</html>
