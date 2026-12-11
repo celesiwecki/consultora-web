@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mica y Cele Consultora</title>
+<title>Hormika</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +37,8 @@ p{margin:0}a{color:inherit}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
 nav .in{display:flex;align-items:center;gap:16px;min-height:68px}
 .logo{font:800 20px "Plus Jakarta Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo span{display:grid;line-height:1.1}.logo small{font:500 11px Inter,sans-serif;color:var(--mut);letter-spacing:0}
+@media(max-width:420px){.logo small{display:none}}
 .logo i{width:30px;height:30px;border-radius:8px;background:var(--navy);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px;position:relative}
 .logo i::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--pink);border:2px solid var(--bg)}
 nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
@@ -46,7 +48,7 @@ nav .btn{min-height:42px;padding:0 18px}
 @media(max-width:420px){nav .btn{padding:0 12px;font-size:14px}.logo{font-size:18px}}
 </style>
 <nav><div class="in">
-  <a class="logo" href="#inicio"><i>M</i>Mica &amp; Cele</a>
+  <a class="logo" href="#inicio" aria-label="Hormika, inicio"><i><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="#fff"><ellipse cx="6" cy="12" rx="3" ry="2.6"/><ellipse cx="11.5" cy="12" rx="2.2" ry="2"/><ellipse cx="17.5" cy="12" rx="3.6" ry="3"/><path d="M9 10L7 6M10 10l1-4M13 10l2-4M9 14l-2 4M11 14l0 4M14 14l2 4M4 10L2 7M4 9.5l-1-3" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg></i><span>Hormika<small>Sistemas de gestión para empresas</small></span></a>
   <ul><li><a href="#servicios">Servicios</a></li><li><a href="#rubros">Rubros</a></li><li><a href="#casos">Casos</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#equipo">Equipo</a></li></ul>
   <a class="btn p" href="#contacto">Pedí una cotización</a>
 </div></nav>
@@ -229,7 +231,7 @@ nav .btn{min-height:42px;padding:0 18px}
 @media(max-width:420px){.mem{grid-template-columns:1fr}}
 </style>
 <section class="band" id="equipo"><div class="in">
-  <div class="sh"><h2>Nuestro equipo</h2><p>Entre las dos cubrimos el desarrollo, la seguridad, las pruebas y la atención de cada cliente, de la primera reunión al soporte.</p></div>
+  <div class="sh"><h2>Nuestro equipo</h2><p>Como en una colonia de hormigas, un equipo chico que hace el trabajo de uno grande. Entre las dos cubrimos el desarrollo, la seguridad, las pruebas y la atención de cada cliente, de la primera reunión al soporte.</p></div>
   <div class="team">
     <div class="mem"><div class="av" style="background:#2f5bea">M</div><div>
       <h3>Micaela García</h3><p class="role">Co-fundadora y especialista en ciberseguridad</p>
@@ -291,7 +293,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   </div>
 </div></section>
 <footer><div class="in">
-  <span>© 2026 Mica &amp; Cele · Consultora de sistemas · Buenos Aires, Argentina</span>
+  <span>© 2026 Hormika · Sistemas de gestión para empresas · Buenos Aires, Argentina</span>
   <span style="display:flex;gap:20px;flex-wrap:wrap"><a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#proceso">Proceso</a><a href="#equipo">Equipo</a></span>
 </div></footer>
 
